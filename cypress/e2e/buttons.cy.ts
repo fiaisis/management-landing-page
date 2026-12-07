@@ -17,7 +17,7 @@ describe('Management Landing Page', () => {
   it('displays the Grafana button', () => {
     cy.contains('Grafana')
       .should('be.visible')
-      .should('have.attr', 'href', 'https://management.reduce.isis.cclrc.ac.uk/grafana');
+      .should('have.attr', 'href', 'https://grafana.observability.isis.rl.ac.uk');
   });
 
   it('displays the secrets button', () => {
