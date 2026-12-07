@@ -18,7 +18,7 @@ export default function Home() {
           </Button>
           <Button
             variant="contained"
-            href="https://management.reduce.isis.cclrc.ac.uk/grafana"
+            href="https://grafana.observability.isis.rl.ac.uk"
           >
             Grafana
           </Button>
