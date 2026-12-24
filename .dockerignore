@@ -1,0 +1,11 @@
+.git
+.github
+.localhub
+.next
+.DS_Store
+node_modules
+cypress
+cypress.config.ts
+Dockerfile
+README.md
+*.log
